@@ -3,9 +3,9 @@
     "id": 1,
     "name": "CapCut - Video Editor",
     "category": "Entertainment",
-    "version": "v28.5.0",
+    "version": "v29.0.0",
     "size": "258MB",
-    "updated": "1 Dec 2026",
+    "updated": "14 Dec 2026",
     "icon": "images/apps/capcut.png",
     "description": "A video editing application with tools for creating and editing videos and run without VPN.",
     "about": "CapCut - Video Editor provides video editing tools and features for creating and enhancing videos.",
@@ -17,7 +17,7 @@
       "Video export"
     ],
     "changelog": "Updated listing.",
-    "apk": "https://github.com/faique-hub/APK-Vault/releases/download/v28.5.0/CapCut.apk"
+    "apk": "https://github.com/faique-hub/APK-Vault/releases/download/v29.0.0/CapCut.apk"
   },
 
   {
